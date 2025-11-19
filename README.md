@@ -1,0 +1,1 @@
+Application uses Mosquito MQ to send midi and HID messages to arbitrary subscribers. For use in embedded devices for simplified device control.
